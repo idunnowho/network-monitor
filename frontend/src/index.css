@@ -49,8 +49,8 @@
 }
 
 :root {
-    --background: oklch(1 0 0);
-    --foreground: oklch(0.145 0 0);
+    --background: oklch(31.085% 0.03442 277.255);
+    --foreground: oklch(12.327% 0.03627 271.059);
     --card: oklch(1 0 0);
     --card-foreground: oklch(0.145 0 0);
     --popover: oklch(1 0 0);

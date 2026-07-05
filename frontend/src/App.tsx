@@ -1,31 +1,23 @@
-import { useEffect, useState } from "react"
-import { getHello } from "./services/api"
-
-
+import { Routes, Route} from "react-router-dom";
+import Login from "./pages/login";
+import Home from "./pages/home";
 
 function App() {
   // This is typescript section
-  const [message, setMessage] = useState("");
+  // const [message, setMessage] = useState("");
 
-  useEffect(() => {
-    getHello().then((data) => {
-      setMessage(data.Hello);
-    });
-  }, []);
+  // useEffect(() => {
+  //   getHello().then((data) => {
+  //     setMessage(data.message);
+  //   });
+  // }, []);
 
   return (
-    <>
-      <div className="min-h-screen flex items-center justify-center">
-        <h1 className="text-4xl font-bold">
-          Network Monitor 
-        </h1>
-        <p className="mt-4">
-          Backend Says: {message}
-        </p>  
-      </div>
-      
-    </>
-  )
+    <Routes>
+      <Route path="/" element={<Home />} />
+      <Route path="/login" element={<Login />} />
+    </Routes>
+  );
 }
 
 export default App
